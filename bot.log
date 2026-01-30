@@ -1,0 +1,2 @@
+# Binance Bot Logs
+2026-01-30 21:02:53,844 - BinanceBot - ERROR - Unexpected error: API Key and Secret must be set in environment variables.
